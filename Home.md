@@ -6,7 +6,7 @@ And `Yorimi` will notificate the time that reach to the cost you wrote previousl
 
 ## How to use
 
-- you should add a rule that contain cost per time such as `$1 per 30min.`, `300 Won per 15min.`, etc.  
+- You should add a rule that contain cost per time such as `$1 per 30min.`, `300 Won per 15min.`, etc.  
 - Next, add the cost limit that you can pay as most as you can, or as you want.
 - Last, Don't worry about your budget! `Yorimi` will notice you when the time or cost you set will almost there.
 
