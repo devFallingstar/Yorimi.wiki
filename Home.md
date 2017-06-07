@@ -1,4 +1,4 @@
-# Yorimi(요리미)
+# What is Yorimi(요리미)
 
 `Yorimi` is a notification-timer application that you can use on android OS.  
 You can input rules of cost per time of shop such as '$1 per 30min.', '300 Won per 15min.', etc.  
