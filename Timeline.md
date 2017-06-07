@@ -9,6 +9,9 @@ Our timeline is consist of 3 steps, Prototype, Alpha release and final release.
     + Implement Functional parts(2 week)
     + Implement additional design and functions
     + Code refactoring and git management
-# Alpha
+# Alpha release
 + May, 16th - Alpha release(with non-market version)
 + May, 18th - Mid presentation
+# Release
++ June, 7th - Market release.
++ June, 8th - Final presentation
